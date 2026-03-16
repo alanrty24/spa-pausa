@@ -1,0 +1,38 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@1,5..1200,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import 'tailwindcss';
+
+html {
+  scroll-behavior: smooth;
+}
+
+@theme{
+  --font-roboto: "Roboto", sans-serif;
+  --font-manrope: "Manrope";
+  --font-serif: "playfair", serif;
+}
+
+
+.playfair-italic {
+  font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: italic;
+  font-variation-settings:
+  "wdth" 100;
+}
+
+:root {
+  /* Variables */
+  --color-sage: #B2AC88;
+  --color-offwhite: #f9f9f9;
+  --color-earth: #5c5441;
+  --color-sand: #E5E1D3;
+  font-family: 'Manrope', sans-serif;
+}
+
+body {
+  @apply min-h-screen;
+  background-color: var(--color-offwhite);
+  color: var(--color-earth);
+}
